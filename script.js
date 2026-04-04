@@ -84,14 +84,10 @@ P['home']=`
         </div>
         <!-- Slide 2 -->
         <div class="carousel-item">
-            <div class="carousel-bg" style="background-image: url('images/hero-banner.png');"></div>
-            <div class="carousel-overlay" style="position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(30,63,46,0.6);"></div>
-            <div class="container carousel-content" style="position:relative;z-index:10;height:100%;display:flex;flex-direction:column;justify-content:center;color:white;max-width:800px;">
-                <span class="tag tag-light" style="color:var(--clr-cream);font-size:1rem;margin-bottom:1rem;">Community Event</span>
-                <h1 style="color:white;font-size:clamp(3rem, 6vw, 4.5rem);margin-bottom:1.5rem;text-shadow:0 2px 10px rgba(0,0,0,0.3);">50th Anniversary Gala</h1>
-                <p style="font-size:1.25rem;color:var(--clr-cream);margin-bottom:2rem;text-shadow:0 2px 5px rgba(0,0,0,0.5);max-width:600px;">Join us on March 27, 2026, to celebrate half a century of building healthy lives.</p>
-                <div class="header-actions" style="flex-direction:row;width:auto;gap:1.5rem;">
-                    <button onclick="go('gala')" class="btn btn-primary" style="font-size:1.1rem;padding:0.8rem 2rem;border:none;">Event Details</button>
+            <div class="carousel-bg" style="background-image: url('images/hero-banner.png'); background-size: contain; background-repeat: no-repeat; background-color: var(--clr-forest);"></div>
+            <div class="container carousel-content" style="position:relative;z-index:10;height:100%;display:flex;flex-direction:column;justify-content:flex-end;color:white;max-width:800px;padding-bottom:2rem;">
+                <div class="header-actions" style="flex-direction:row;width:auto;gap:1.5rem;justify-content:center;">
+                    <button onclick="go('gala')" class="btn btn-primary" style="font-size:1.1rem;padding:0.8rem 2rem;border:none;">View Event Details</button>
                 </div>
             </div>
         </div>
