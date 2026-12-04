@@ -5,10 +5,9 @@ A student redesign concept of the Woolwich Counselling Centre website, built as 
 Live demo: https://wccdemo.netlify.app/
 
 ## What I focused on
-- Simpler navigation (fewer duplicate menu items)
-- Clear access to services, fees and contact information
-- A crisis support link on every page
-- Accessibility: alt text, keyboard navigation, colour contrast, mobile menu
+- Simplified navigation with fewer duplicate menu items
+- Clearer access to services, fees and contact information
+- A clean, responsive layout
 
 ## Built with
-_List HTML/CSS/JS, framework, etc._
+HTML, CSS and JavaScript
